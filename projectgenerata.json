@@ -1,0 +1,19 @@
+{
+  "name": "kyverno-policy-engine",
+  "domain": "devsecops",
+  "complexity": "expert",
+  "idea": "Kyverno Policy Engine",
+  "use_case": "Policy-as-code with Kyverno",
+  "pain_point": "No resource limits = noisy neighbor OOMs weekly",
+  "success_metric": "Enforce limits, registry allowlist, netpol",
+  "stack": "Go, Kyverno, Vault, Falco, Sigstore, In-Toto, SLSA L3",
+  "language": "go",
+  "free_tier": "GitHub Free",
+  "week": 4,
+  "fingerprint": "41dc27ac350b",
+  "team": [
+    "Ken (Security Engineer)",
+    "Priya (Staff Architect)",
+    "Marcus (Senior Dev)"
+  ]
+}
